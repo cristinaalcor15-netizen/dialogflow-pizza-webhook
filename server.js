@@ -7,7 +7,7 @@ app.use(bodyParser.json());
 const PORT = process.env.PORT || 3000;
  
 // Regulile afacerii Pizza Bella (aceleași ca în Landbot)
-const PRETURI = { 'mică': 25, 'medie': 32, 'mare': 40 };
+const PRETURI = { 'mica': 25, 'medie': 32, 'mare': 40 };
 const TRANSPORT = 15;                // lei
 const PRAG_TRANSPORT_GRATUIT = 80;   // lei
  
